@@ -242,3 +242,28 @@ app_license = "mit"
 # 	"Logging DocType Name": 30  # days to retain logs
 # }
 
+
+
+# ================  Adding ========================
+
+
+# Pos Api Khattab
+
+# pos_api_khattab
+
+
+
+
+
+
+
+
+fixtures = [{"dt": "Custom Field", "filters": [["module", "=", "Pos Api Khattab"]]}]
+
+
+
+
+
+
+
+

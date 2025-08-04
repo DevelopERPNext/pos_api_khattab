@@ -1,0 +1,15 @@
+[
+ {
+  "doctype": "Custom Field",
+  "dt": "POS Invoice",
+  "module": "Pos Api Khattab",
+  "name": "id_uuid_a_001",
+  "fieldname": "id_uuid_a_001",
+  "fieldtype": "Data",
+  "label": "رقم UUID",
+  "insert_after": "is_return",
+  "allow_on_submit": 0,
+  "read_only": 0,
+  "sync_on_migrate": 1
+ }
+]
